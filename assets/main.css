@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@font-face {
+  font-family: '98Font';
+  src: url('./fonts/WindowsRegular.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+body {
+  font-family: '98Font', sans-serif;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+}
+
+.body-section {
+  background-color: #008081;
+  padding: 20px 20px 0px 20px;
+  width: 1100px;
+  height: 100vh;
+}
+
+.desktop-title {
+  font-size: 12px;
+  color: white;
+  font-size: 16px;
+}
+
+.clicked:active {
+  background-color: blue;
+}
+
+.home-wrapper {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.model {
+  width: 400px;
+  max-height: 400px !important; /* //? this being ignored lol */
+  position: fixed;
+  top: 24%;
+  left: 38%;
+  display: flex;
+  flex-direction: column;
+}
+
+.model-content {
+  padding: 10px;
+  overflow-y: auto;
+  flex-grow: 1;
+  min-height: 0;
+}

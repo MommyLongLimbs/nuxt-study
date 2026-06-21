@@ -1,5 +1,5 @@
 <template>
-    <div>
-        login page
-    </div>
+    <Model title="Login">
+        <LoginContent />
+    </Model>
 </template>

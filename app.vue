@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="body-section">
     <NuxtLayout>
       <NuxtPage />
       </ NuxtLayout>
